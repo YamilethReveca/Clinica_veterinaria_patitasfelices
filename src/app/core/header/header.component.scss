@@ -1,0 +1,75 @@
+@import url('./../../../styles.scss');
+
+.header {
+  width: 100%;
+  background-color: var(--background-color-header-footer);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  padding: 1.5rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+
+  .nav {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+
+    img {
+      width: 120px;
+      height: auto;
+
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: var(--color-text);
+    }
+
+    ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      margin: 0;
+      padding: 0;
+
+      li {
+        a {
+          text-decoration: none;
+          color: var(--color-text2);
+          font-weight: 500;
+          transition: color 0.3s ease;
+
+          &.active {
+            color: var(--color-text);
+            text-decoration: underline;
+          }
+
+          &:hover {
+            color: var(--color-fuente)
+          }
+        }
+      }
+
+      .login-link {
+        padding: 6px 12px;
+        background-color: var(--boton-color);
+        color: #fff !important;
+        font-weight: bold;
+        transition: background-color 0.3s, color 0.3s;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .login-link:hover {
+        background-color: var(--boton-color-hover);
+        color: #fff;
+      }
+
+    }
+  }
+}

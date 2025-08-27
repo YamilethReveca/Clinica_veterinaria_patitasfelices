@@ -30,6 +30,7 @@
               "src/assets"
             ],
             "styles": [
+              "node_modules/fontisto/css/fontisto/fontisto.css",
               "src/styles.scss"
             ],
             "scripts": []

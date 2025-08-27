@@ -1,0 +1,86 @@
+@import url('./../../../styles.scss');
+
+.inicio {
+  font-family: var(--font-family);
+  padding: 2rem;
+  background-color: var( --background-color-body);
+  color: var(--color-text);
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: var(--color-fuente-secundario);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+.casos-reales h2 {
+  text-align: center;
+  color: var(--color-fuente-secundario);
+  margin-bottom: 2rem;
+}
+
+.caso {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  background-color: var(--color-cards-casos);
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.caso img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.detalle-caso h3 {
+  margin: 0 0 0.5rem 0;
+  color: var(--color-fuente);
+}
+
+.detalle-caso p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.cta {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 1.2rem;
+}
+
+.cta a {
+  color: var(--color-fuente-secundario);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.cta a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .caso {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .caso img {
+    width: 100%;
+    height: auto;
+  }
+}

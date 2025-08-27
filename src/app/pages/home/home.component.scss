@@ -1,0 +1,72 @@
+@import url('./../../../styles.scss');
+
+
+.home {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 2rem;
+  padding: 3rem 5rem;
+  background-color: var(--background-color-body);
+
+  .home-text {
+    h1 {
+      font-size: 2.5rem;
+      color: var(--color-fuente-secundario);
+      margin-bottom: 1rem;
+    }
+
+    p {
+      font-size: 1.2rem;
+      color:var(--color-text);
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+
+    .home-values {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+
+      .value-card {
+        flex: 1;
+        min-width: 180px;
+        background-color: var(--color-cards-casos);
+        padding: 1rem;
+        border-radius: 12px;
+        box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.08);
+
+        h3 {
+          font-size: 1.1rem;
+          color: var(--card-home-color);
+          margin-bottom: 0.5rem;
+        }
+
+        p {
+          font-size: 0.95rem;
+          color:var(--color-text);
+        }
+      }
+    }
+  }
+
+  .home-image {
+    img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    }
+  }
+}
+
+/* Versión responsive */
+@media (max-width: 900px) {
+  .home {
+    grid-template-columns: 1fr;
+    text-align: center;
+
+    .home-values {
+      justify-content: center;
+    }
+  }
+}

@@ -1,0 +1,49 @@
+<div class="registro-container">
+  <h1>Regístrate en nuestra Clínica Veterinaria</h1>
+  <p>Completa el formulario para agendar tus citas y acceder a todos nuestros servicios.</p>
+
+  <form class="registro-form">
+    <!-- Datos personales -->
+    <div class="form-group">
+      <label for="nombre">Nombre completo</label>
+      <input type="text" id="nombre" placeholder="Ingresa tu nombre completo" required>
+    </div>
+
+    <div class="form-group">
+      <label for="correo">Correo electrónico</label>
+      <input type="email" id="correo" placeholder="ejemplo@correo.com" required>
+    </div>
+
+    <div class="form-group">
+      <label for="telefono">Teléfono</label>
+      <input type="tel" id="telefono" placeholder="+56 9 1234 5678" required>
+    </div>
+
+    <!-- Información de la mascota -->
+    <h2>Información de tu mascota</h2>
+
+    <div class="form-group">
+      <label for="nombreMascota">Nombre de la mascota</label>
+      <input type="text" id="nombreMascota" placeholder="Ej: Rocky, Luna, Tom" required>
+    </div>
+
+    <div class="form-group">
+      <label for="tipoMascota">Tipo de mascota</label>
+      <select id="tipoMascota" required>
+        <option value="">Selecciona...</option>
+        <option value="perro">Perro</option>
+        <option value="gato">Gato</option>
+        <option value="ave">Ave</option>
+        <option value="otro">Otro</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="edadMascota">Edad de la mascota</label>
+      <input type="number" id="edadMascota" placeholder="Ej: 3 años" required>
+    </div>
+
+    <!-- Botón de envío -->
+    <button type="submit" class="btn-registrar">Registrarme</button>
+  </form>
+</div>

@@ -1,0 +1,67 @@
+@import url(../../../styles.scss);
+
+.citas-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: var(--color-fondo-formulario);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.citas-container h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-fuente);
+}
+
+.citas-container p {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  color: var(--color-text);
+}
+
+.form-cita {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group {
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: bold;
+  color: var(--color-text);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: none;
+}
+
+.btn-agendar {
+  padding: 0.8rem 1.2rem;
+  background: var(--boton-color);
+  color: var(--color-text2);
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-agendar:hover {
+  background: var(--boton-color-hover);
+}

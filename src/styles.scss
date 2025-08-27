@@ -1,1 +1,30 @@
-/* You can add global styles to this file, and also import other style files */
+
+
+:root {
+
+  --color-text2: white;
+  --color-text: #333;
+  --font-family:"Roboto", sans-serif;
+  --background-color-header-footer: #5AA7A7;
+  --background-color-body: #fefefe;
+  --color-fuente: #31756e;
+  --color-fuente-secundario: #4b9e8f;
+  --color-cards-casos: #f0f8f5;
+  --color-fondo-formulario:#fdfdfd;
+  --card-home-color:  #1e7a6c;
+  --boton-color:#204051;
+  --boton-color-hover:#3b6978;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background-color-body);
+  color: var(--color-text);
+}
